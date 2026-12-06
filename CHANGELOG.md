@@ -1,5 +1,11 @@
 # Изменения
 
+## 0.1.1 — 2026-12-06 01:45 UTC
+
+hash: 8c46b0ff7be2f55cfb3b1c17c27c4944ea4892d53ddce6cd002e2627f7e22296
+
+- Тест свежей сессией — кликабельная file:// ссылка (PASS). Публикация на GitHub: поле `package` в SKILL.md. Пример пути в SKILL.md и артефакте обезличен (`/home/user/`).
+
 ## 0.1.0 — 2026-12-05 09:30 UTC
 
 - Первый выпуск. Перенос скилла `pi-native-rendering` из `task-orchestrator/docs/agents/skills/`

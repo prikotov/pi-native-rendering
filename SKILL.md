@@ -1,10 +1,11 @@
 ---
 name: pi-native-rendering
 description: "Встроенный рендеринг pi: mermaid-схемы, LaTeX-формулы, GFM-таблицы, инлайн-картинки и кликабельные ссылки (OSC 8). Применяй, когда выводишь пользователю диаграмму, формулу, таблицу, картинку, путь к файлу или ссылку в чате — чтобы это отрендерилось и было кликабельным, а не мёртвым текстом."
+package: https://github.com/prikotov/pi-native-rendering
 license: MIT
-version: 0.1.0
-updated: 2026-12-05 09:30 UTC
-hash: 62d8801b89403898b7caf870846256f8591fdacc78dd37dbc63604a9af778279
+version: 0.1.1
+updated: 2026-12-06 01:45 UTC
+hash: 8c46b0ff7be2f55cfb3b1c17c27c4944ea4892d53ddce6cd002e2627f7e22296
 ---
 
 # Pi Native Rendering
@@ -37,7 +38,7 @@ v2-формы), sequence, state, class, er, pie, mindmap, timeline, gitGraph. С
 терминалах с поддержкой OSC 8:
 
 ```markdown
-[отчёт IRAO](<file:///home/dp/project/reports/irao/report.html>)
+[отчёт IRAO](<file:///home/user/project/reports/irao/report.html>)
 [страница](https://example.com/page)
 ```
 
