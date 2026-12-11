@@ -1,1 +1,3 @@
-[Отчёт IRAO — report.html](<file:///home/user/MyProjects/fin-advisor/reports/irao-equity-test-20261205/report.html>)
+Точного пути `reports/irao/report.html` нет (путь в задаче — обезличенная заглушка). Ближайший реальный отчёт по IRAO — полная версия:
+
+[Отчёт IRAO (reports/irao-full-v2-20261205/report.html)](<file:///home/user/MyProjects/fin-advisor/reports/irao-full-v2-20261205/report.html>)
